@@ -71,3 +71,4 @@ class MainActivity : AppCompatActivity() {
             else -> ""  // Return empty if invalid input
         }
 
+layout/activity_main.xml
